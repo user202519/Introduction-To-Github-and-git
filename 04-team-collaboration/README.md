@@ -194,7 +194,12 @@ When you are done, your instructor will check the team repository for:
 **Submit:** The team repository link (e.g., `https://github.com/owner-username/useful-tools-for-students`). Make sure to include the GitHub usernames of all team members so contributions can be verified.
 
 ---
+VISUAL STUDIO CODE
+Visual Studio Code (vs code) this is a free code editor developed by microsoft.
+this is used by students to write and edit programs in languages such as C++, Python and java.
 
+VS Code provides tools and syntax highlighting, extensions and debugging features that making easier.
+Students use VS Code for learning programming,doing assignments, andcreating projects.
 ## Reference
 
 - [About collaborative development models - GitHub Docs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests)
